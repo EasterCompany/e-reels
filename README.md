@@ -9,6 +9,9 @@ Install it from the marketplace of the e-server you administer: Marketplace, e-r
 for the agent. It supports Delta, Diana and Dakota (`manifest.json`), and its entry point is
 WORKFLOW.md.
 
+Its icon is `icon.png`, named by `icon` in the manifest: a packaged marketplace entry may
+carry one image of its own, drawn beside its name.
+
 What the host needs is in `requirements.json`: Python 3 with Pillow, and FFmpeg (which provides
 FFprobe). An Inter family font renders the type; the renderer looks in the usual system font
 directories and `E_REELS_FONT` names one explicitly. `capture.mjs` takes product screenshots
