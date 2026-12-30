@@ -1,0 +1,5 @@
+{
+  "capabilities": ["filesystem", "shell"],
+  "addons": [],
+  "system_packages": ["python", "python-pillow", "ffmpeg"]
+}

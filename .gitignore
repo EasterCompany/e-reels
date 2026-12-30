@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+# Sound receipts and other private inboxes belong to the machine that made them, never the repo.
+.sound-inbox/
+*.dat
+# Campaigns are the work, not the package: storyboards, assets, sound, rendered masters.
+demo/
+campaign/
+output/

@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "id": "eastercompany/e-reels",
+  "name": "e-reels",
+  "type": "workflow",
+  "version": "1.0.0",
+  "author": "Easter Company",
+  "description": "Produce a vertical short-form video end to end: concept, storyboard, original sound, rendered master, review frames and a validation report. 1080x1920 at 30 fps, one master for Shorts, Reels and TikTok.",
+  "agents": {
+    "recommended": ["delta", "diana", "dakota"],
+    "supported": ["delta", "diana", "dakota"]
+  },
+  "minimum_server_version": "0.64.0",
+  "entrypoint": "WORKFLOW.md",
+  "license": "Proprietary",
+  "tags": ["video", "short-form", "reels", "shorts", "marketing", "media"]
+}
